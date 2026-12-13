@@ -1,0 +1,5 @@
+{
+  "FREE": { "rubles": 5000, "multiplier": 1, "seconds": 0 },
+  "KOKUS": { "rubles": 30000, "multiplier": "5x", "seconds": 600 },
+  "PERIS": { "rubles": 1, "multiplier": "10x", "seconds": 120 }
+}
