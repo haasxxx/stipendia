@@ -31,15 +31,17 @@ jobs:
           fi
           echo "PROJECT_DIR=$(dirname "$SETTINGS")" >> "$GITHUB_ENV"
 
-      - name: Inject stipend.json URL
+      - name: Inject json URLs
         env:
           REPO: ${{ github.repository }}
           BRANCH: ${{ github.ref_name }}
         run: |
-          URL="https://raw.githubusercontent.com/${REPO}/${BRANCH}/stipend.json"
+          BASE="https://raw.githubusercontent.com/${REPO}/${BRANCH}"
           FILE=$(find "$PROJECT_DIR" -name MainActivity.kt | head -n 1)
-          sed -i "s|__STIPEND_URL__|${URL}|" "$FILE"
-          echo "Средняя стипендия берётся из: $URL"
+          sed -i "s|__STIPEND_URL__|${BASE}/stipend.json|" "$FILE"
+          sed -i "s|__PROMO_URL__|${BASE}/promocodes.json|" "$FILE"
+          echo "Средняя стипендия берётся из: ${BASE}/stipend.json"
+          echo "Промокоды берутся из: ${BASE}/promocodes.json"
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
