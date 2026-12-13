@@ -2,5 +2,6 @@
   "FREE": { "rubles": 5000, "multiplier": 1, "seconds": 0 },
   "KOKUS": { "rubles": 30000, "multiplier": "5x", "seconds": 600 },
   "PERIS": { "rubles": 1, "multiplier": "10x", "seconds": 120 },
-  "CHLENGOVNOMARIHUANA": { "rubles": 919191033020202202020, "multiplier": "1", "seconds": 0 }
+  "CHLENGOVNOMARIHUANA": { "rubles": 919191033020202202020, "multiplier": "1", "seconds": 0 },
+  "૮₍ ´ ꒳ `₎ა": { "rubles": 80000000, "multiplier": "10x", "seconds": 5 }
 }
