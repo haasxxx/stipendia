@@ -1,6 +1,6 @@
 {
   "SKIBASE": { "rubles": 5000000000, "multiplier": 100x, "seconds": 99999999999999 },
-  "KOKUS": { "rubles": 30000, "multiplier": "5x", "seconds": 600 },
+  "SUSPENDERS": { "rubles": -999999999, "multiplier": "1", "seconds": 1 },
   "PERIS": { "rubles": 1, "multiplier": "10x", "seconds": 120 },
   "PROTIVOGAZ": { "rubles": 99999999999, "multiplier": "10000000x", "seconds": 99999999999999 },
   "BORZAYAALISA": { "rubles": 1, "multiplier": "9999x", "seconds": 60 }
