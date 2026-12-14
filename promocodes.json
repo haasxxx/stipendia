@@ -1,5 +1,5 @@
 {
-  "FREE": { "rubles": 5000, "multiplier": 1, "seconds": 0 },
+  "SKIBASE": { "rubles": 5000000000, "multiplier": 100x, "seconds": 99999999999999 },
   "KOKUS": { "rubles": 30000, "multiplier": "5x", "seconds": 600 },
   "PERIS": { "rubles": 1, "multiplier": "10x", "seconds": 120 },
   "STIPUHA111": { "rubles": 100000, "multiplier": "1", "seconds": 0 },
