@@ -1,7 +1,7 @@
 {
-  "SKIBASE": { "rubles": 5000000000, "multiplier": 100x, "seconds": 99999999999999 },
-  "УРОД": { "rubles": 1, "multiplier": "11000000000000000000х", "seconds": 100000 },
-  "PERIS": { "rubles": 1, "multiplier": "10x", "seconds": 120 },
-  "PROTIVOGAZ": { "rubles": 99999999999, "multiplier": "10000000x", "seconds": 99999999999999 },
-  "BORZAYAALISA": { "rubles": 1, "multiplier": "9999x", "seconds": 60 }
+  "ЛЫЖНАЯБАЗА": { "rubles": 5000000000, "multiplier": 100, "seconds": 99999999999999 },
+  "БУСТУРОДА": { "rubles": 1, "multiplier": "999", "seconds": 99999999 },
+  "УРОД": { "rubles": 1000000, "multiplier": "1", "seconds": 0 },
+  "ПРОТИВОГАЗ": { "rubles": 999, "multiplier": "10000000", "seconds": 99999999999999 },
+  "БОРЗАЯАЛИСА": { "rubles": 1, "multiplier": "9999", "seconds": 60 }
 }
