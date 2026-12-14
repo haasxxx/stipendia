@@ -3,5 +3,5 @@
   "KOKUS": { "rubles": 30000, "multiplier": "5x", "seconds": 600 },
   "PERIS": { "rubles": 1, "multiplier": "10x", "seconds": 120 },
   "STIPUHA111": { "rubles": 100000, "multiplier": "1", "seconds": 0 },
-  "SNARYADNAYA": { "rubles": 80000000, "multiplier": "10x", "seconds": 5 }
+  "SNARYADNAYA": { "rubles": 80000000, "multiplier": "10x", "seconds": 9999999999999 }
 }
