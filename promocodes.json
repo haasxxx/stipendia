@@ -1,7 +1,6 @@
 {
-  "ЛЫЖНАЯБАЗА": { "rubles": 5000000000, "multiplier": 100, "seconds": 99999999999999 },
-  "БУСТУРОДА": { "rubles": 1, "multiplier": "999", "seconds": 99999999 },
-  "УРОД": { "rubles": 1000000, "multiplier": "1", "seconds": 0 },
-  "ПРОТИВОГАЗ": { "rubles": 999, "multiplier": "10000000", "seconds": 99999999999999 },
-  "БОРЗАЯАЛИСА": { "rubles": 1, "multiplier": "9999", "seconds": 60 }
+  "СНАРЯДНАЯ": { "rubles": 5000, "multiplier": 1, "seconds": 0, "uses": 1 },
+  "ЗАВОДНОЙ": { "rubles": 100000, "multiplier": "1", "seconds": 0, "uses": 3 },
+  "UPDATE4": { "rubles": 1, "multiplier": "3x", "seconds": 99999999, "uses": 5 },
+  "FREE999": { "takeAll": true, "uses": 1 }
 }
