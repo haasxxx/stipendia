@@ -40,8 +40,12 @@ jobs:
           FILE=$(find "$PROJECT_DIR" -name MainActivity.kt | head -n 1)
           sed -i "s|__STIPEND_URL__|${BASE}/stipend.json|" "$FILE"
           sed -i "s|__PROMO_URL__|${BASE}/promocodes.json|" "$FILE"
+          sed -i "s|__INFO_URL__|${BASE}/info.json|" "$FILE"
+          sed -i "s|__CRYPTO_URL__|${BASE}/crypto.json|" "$FILE"
           echo "Средняя стипендия берётся из: ${BASE}/stipend.json"
           echo "Промокоды берутся из: ${BASE}/promocodes.json"
+          echo "Информация берётся из: ${BASE}/info.json"
+          echo "Курсы криптовалют берутся из: ${BASE}/crypto.json"
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
