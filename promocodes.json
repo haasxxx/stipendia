@@ -1,6 +1,6 @@
 {
   "СНАРЯДНАЯ": { "rubles": 5000, "multiplier": 1, "seconds": 0, "uses": 1 },
-  "ЗАВОДНОЙ": { "rubles": 100000, "multiplier": "1", "seconds": 0, "uses": 3 },
+  "ЗАВОДНОЙ": { "rubles": 10000, "multiplier": "1", "seconds": 0, "uses": 3 },
   "UPDATE4": { "rubles": 1, "multiplier": "3x", "seconds": 99999999, "uses": 5 },
   "FREE999": { "takeAll": true, "uses": 1 }
 }
